@@ -134,6 +134,9 @@ h3 { font-size: clamp(18px, 1.85vw, 24px); margin: 0; line-height: 1.25; letter-
 .store-link { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-top: auto; border-top: 1px solid var(--line); padding-top: 13px; font-size: 13px; font-weight: 700; }
 .store-link span { color: var(--highlight); font-size: 16px; }
 .store-link:hover { color: var(--highlight); }
+.store-links { display: flex; flex-wrap: wrap; gap: 8px; margin-top: auto; border-top: 1px solid var(--line); padding-top: 12px; }
+.store-links .store-link { flex: 1 0 auto; justify-content: center; min-height: 44px; margin: 0; padding: 8px; border: 1px solid var(--line); border-radius: 7px; font-size: .875rem; }
+.store-links .store-link:hover { border-color: var(--highlight); }
 .site-footer { border-top: 1px solid var(--line); }
 .footer-inner { min-height: 93px; }
 .footer-inner > a:last-child { color: var(--muted); font-size: 13px; }
