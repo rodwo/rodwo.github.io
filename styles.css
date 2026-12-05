@@ -132,7 +132,6 @@ h3 { font-size: clamp(18px, 1.85vw, 24px); margin: 0; line-height: 1.25; letter-
 .app-title p, .description { color: var(--muted); font-size: 13px; line-height: 1.65; }
 .app-title p { margin: 2px 0 0; }
 .description { margin: 14px 0 10px; }
-.purchase-info { margin: 0 0 14px; font-size: 14px; line-height: 1.5; font-weight: 600; }
 .store-link { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-top: auto; border-top: 1px solid var(--line); padding-top: 13px; font-size: 13px; font-weight: 700; }
 .store-link span { color: var(--highlight); font-size: 16px; }
 .store-link:hover { color: var(--highlight); }
