@@ -79,6 +79,7 @@ img { display: block; max-width: 100%; }
 nav { display: flex; align-items: center; gap: 28px; font-size: 14px; font-weight: 600; }
 .main-nav { flex-wrap: wrap; }
 .nav-work { color: var(--muted); }
+.main-nav [aria-current="page"] { color: var(--accent); }
 .store-nav-group { display: flex; gap: 8px; }
 .store-nav { padding: 10px 14px; border: 1px solid #42444a; border-radius: 7px; }
 nav a:hover { color: var(--accent); }
@@ -203,4 +204,23 @@ body:has(dialog[open]) { overflow: hidden; }
 }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { scroll-behavior: auto !important; transition: none !important; }
+}
+
+.games { padding-block: clamp(36px, 5vw, 72px) 76px; }
+.games h1 { margin: 0 0 32px; }
+.games .app-title h2 { margin: 0; font-size: clamp(24px, 3vw, 36px); }
+.games .app-title p { font-size: 1rem; }
+.blockbling { --tile: #363475; --highlight: #a7e9ff; }
+.blockbling .description { font-size: 1rem; margin-block: 18px 24px; }
+.blockbling .store-link:first-child { background: var(--accent); color: var(--bg); }
+.policy #blockbling a { color: var(--accent); text-decoration: underline; }
+@media (min-width: 761px) {
+  .blockbling { flex-direction: row; }
+  .blockbling .project-art { width: 41%; height: auto; min-height: 320px; }
+  .blockbling .art-shot { width: 42%; max-width: 186px; top: 38px; }
+  .blockbling .project-body { padding: clamp(24px, 3vw, 44px); }
+}
+@media (max-width: 1100px) {
+  .site-header { position: relative; }
+  html { scroll-padding-top: 16px; }
 }

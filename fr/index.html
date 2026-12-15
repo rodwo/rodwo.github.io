@@ -10,6 +10,11 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/styles.css">
+  <script>
+    if (location.hash === "#games" || location.hash === "#blockbling") {
+      location.replace("/fr/games/" + location.search + location.hash);
+    }
+  </script>
   <script src="/gallery.js" defer></script>
   <link rel="alternate" hreflang="en" href="https://acefon-portfolio.rodyn3.chatgpt.site/">
   <link rel="alternate" hreflang="zh-Hant" href="https://acefon-portfolio.rodyn3.chatgpt.site/zh-hant/">
@@ -27,7 +32,8 @@
     <div class="wrap header-inner">
       <a class="brand" href="#top" aria-label="Accueil de Lifnook Studio"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span><span class="brand-name">Lifnook<span class="brand-subtitle">STUDIO</span></span></a>
       <nav class="main-nav" aria-label="Navigation principale">
-        <a class="nav-work" href="#works">Applications</a>
+        <a class="nav-work" href="#works" aria-current="page">Applications</a>
+        <a class="nav-work" href="/fr/games/">Jeux</a>
         <a class="nav-work" href="/fr/privacy/">Confidentialité</a>
         <a class="nav-work" href="/fr/support/">Assistance</a>
         <div class="store-nav-group">
