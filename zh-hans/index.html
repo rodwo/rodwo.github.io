@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#111317">
-  <meta name="description" content="探索 Lifnook Studio 的 App 作品：Shike、小口日常、Rent Journal 与 Nooktally。">
+  <meta name="description" content="探索 Lifnook Studio 的 App 作品：Shike、小口日常、Rent Journal、Nooktally 与居家健身。">
   <title>日常小作｜Lifnook Studio App 作品集</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -211,6 +211,38 @@
               <button type="button" class="icon-button" data-prev aria-label="上一张截图">←</button>
               <span data-count aria-live="polite"></span>
               <button type="button" class="icon-button" data-next aria-label="下一张截图">→</button>
+            </div>
+          </dialog>
+        </article>
+        <article id="home-fitness" class="project fitness" aria-labelledby="home-fitness-title">
+          <button class="project-art" type="button" data-gallery="home-fitness-gallery" aria-label="放大居家健身的 App 截图">
+            <img class="art-shot back-shot" src="/assets/home-fitness/zh-CN/02.webp" width="720" height="1280" loading="lazy" alt="">
+            <img class="art-shot front-shot" src="/assets/home-fitness/zh-CN/01.webp" width="720" height="1280" loading="lazy" alt="">
+            <span class="art-expand" aria-hidden="true">&#10530;</span>
+          </button>
+          <div class="project-body">
+            <p class="category"><span class="dot"></span> 徒手训练</p>
+            <div class="app-title">
+              <img src="/assets/home-fitness/icon.png" width="46" height="46" loading="lazy" alt="">
+              <div><h3 id="home-fitness-title">居家健身</h3><p>每日徒手训练</p></div>
+            </div>
+            <p class="description">安排每周计划，跟随动作示范和计时器完成 30 天挑战。也可以自定义训练并记录进度。</p>
+            <a class="store-link" href="https://play.google.com/store/apps/details?id=com.lifnook.homefitness&amp;hl=zh_CN" target="_blank" rel="noopener">前往 Google Play</a>
+          </div>
+          <dialog id="home-fitness-gallery" aria-labelledby="home-fitness-gallery-title">
+            <div class="gallery-header">
+              <h2 id="home-fitness-gallery-title">居家健身 App 截图</h2>
+              <button type="button" class="icon-button" data-close aria-label="关闭截图" autofocus>&times;</button>
+            </div>
+            <div class="gallery-stage">
+              <img data-shot="/assets/home-fitness/zh-CN/01.webp" width="720" height="1280" alt="在家就能练 无需器械" hidden>
+              <img data-shot="/assets/home-fitness/zh-CN/02.webp" width="720" height="1280" alt="按你的节奏 安排一周训练" hidden>
+              <img data-shot="/assets/home-fitness/zh-CN/03.webp" width="720" height="1280" alt="每天一步 挑战 30 天" hidden>
+            </div>
+            <div class="gallery-controls">
+              <button type="button" class="icon-button" data-prev aria-label="上一张截图">&#8592;</button>
+              <span data-count aria-live="polite"></span>
+              <button type="button" class="icon-button" data-next aria-label="下一张截图">&#8594;</button>
             </div>
           </dialog>
         </article>

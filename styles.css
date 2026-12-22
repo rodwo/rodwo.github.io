@@ -109,12 +109,13 @@ h1 span { color: var(--accent); }
 .paw { --wash: #9ee0d0; --tile: #204238; --highlight: #9cdac5; }
 .rent { --wash: #96b9fb; --tile: #273954; --highlight: #acc7ff; }
 .ledger { --wash: #c4b2ee; --tile: #3b2c54; --highlight: #d5c5ff; }
+.fitness { --wash: #f5ba8b; --tile: #5c3425; --highlight: #ffbf91; }
 
 .works { padding-bottom: 76px; border-top: 1px solid var(--line); }
 .section-heading { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: end; gap: 8px 16px; padding-block: 32px 23px; }
 h2 { margin: 8px 0 0; font-size: clamp(32px, 4vw, 48px); line-height: 1.2; font-weight: 800; letter-spacing: -.055em; }
 .collection-count { color: var(--muted); font-size: 13px; padding-bottom: 4px; white-space: nowrap; }
-.projects { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 20px; }
+.projects { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; }
 .project { overflow: hidden; display: flex; flex-direction: column; background: var(--panel); border: 1px solid var(--line); border-radius: 17px; }
 .project-art { position: relative; isolation: isolate; display: grid; place-items: center; overflow: hidden; width: 100%; height: clamp(180px, 18vw, 235px); background: radial-gradient(ellipse at bottom, var(--tile), #20232a 105%); border: 0; border-bottom: 1px solid var(--line); cursor: zoom-in; }
 .project-art:focus-visible { outline-offset: -5px; }

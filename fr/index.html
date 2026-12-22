@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#111317">
-  <meta name="description" content="Découvrez les applications de Lifnook Studio : Shike, Paw &amp; Bowl, Rent Journal et Nooktally.">
+  <meta name="description" content="Découvrez les applications Lifnook Studio : Shike, Paw &amp; Bowl, Rent Journal, Nooktally et Fitness maison.">
   <title>Lifnook Studio｜Portfolio d’applications</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -211,6 +211,38 @@
               <button type="button" class="icon-button" data-prev aria-label="Capture précédente">←</button>
               <span data-count aria-live="polite"></span>
               <button type="button" class="icon-button" data-next aria-label="Capture suivante">→</button>
+            </div>
+          </dialog>
+        </article>
+        <article id="home-fitness" class="project fitness" aria-labelledby="home-fitness-title">
+          <button class="project-art" type="button" data-gallery="home-fitness-gallery" aria-label="Agrandir les captures de Fitness maison">
+            <img class="art-shot back-shot" src="/assets/home-fitness/fr-FR/02.webp" width="720" height="1280" loading="lazy" alt="">
+            <img class="art-shot front-shot" src="/assets/home-fitness/fr-FR/01.webp" width="720" height="1280" loading="lazy" alt="">
+            <span class="art-expand" aria-hidden="true">&#10530;</span>
+          </button>
+          <div class="project-body">
+            <p class="category"><span class="dot"></span> Exercices au poids du corps</p>
+            <div class="app-title">
+              <img src="/assets/home-fitness/icon.png" width="46" height="46" loading="lazy" alt="">
+              <div><h3 id="home-fitness-title">Fitness maison</h3><p>Au quotidien</p></div>
+            </div>
+            <p class="description">Planifiez vos séances, suivez les démonstrations et le minuteur, puis relevez un défi de 30 jours. Créez vos circuits et suivez vos progrès.</p>
+            <a class="store-link" href="https://play.google.com/store/apps/details?id=com.lifnook.homefitness&amp;hl=fr" target="_blank" rel="noopener">Voir sur Google Play</a>
+          </div>
+          <dialog id="home-fitness-gallery" aria-labelledby="home-fitness-gallery-title">
+            <div class="gallery-header">
+              <h2 id="home-fitness-gallery-title">Captures d’écran de Fitness maison</h2>
+              <button type="button" class="icon-button" data-close aria-label="Fermer les captures" autofocus>&times;</button>
+            </div>
+            <div class="gallery-stage">
+              <img data-shot="/assets/home-fitness/fr-FR/01.webp" width="720" height="1280" alt="À la maison Sans matériel" hidden>
+              <img data-shot="/assets/home-fitness/fr-FR/02.webp" width="720" height="1280" alt="Planifiez votre semaine" hidden>
+              <img data-shot="/assets/home-fitness/fr-FR/03.webp" width="720" height="1280" alt="Un défi pendant 30 jours" hidden>
+            </div>
+            <div class="gallery-controls">
+              <button type="button" class="icon-button" data-prev aria-label="Capture précédente">&#8592;</button>
+              <span data-count aria-live="polite"></span>
+              <button type="button" class="icon-button" data-next aria-label="Capture suivante">&#8594;</button>
             </div>
           </dialog>
         </article>
