@@ -80,6 +80,38 @@
       </div>
 
       <div class="projects">
+        <article id="home-fitness" class="project fitness" aria-labelledby="home-fitness-title">
+          <button class="project-art" type="button" data-gallery="home-fitness-gallery" aria-label="Ampliar las capturas de Ejercicio en casa">
+            <img class="art-shot back-shot" src="/assets/home-fitness/es-ES/02.webp" width="720" height="1280" loading="lazy" alt="">
+            <img class="art-shot front-shot" src="/assets/home-fitness/es-ES/01.webp" width="720" height="1280" loading="lazy" alt="">
+            <span class="art-expand" aria-hidden="true">&#10530;</span>
+          </button>
+          <div class="project-body">
+            <p class="category"><span class="dot"></span> Entrenamiento con tu propio peso</p>
+            <div class="app-title">
+              <img src="/assets/home-fitness/icon.png" width="46" height="46" loading="lazy" alt="">
+              <div><h3 id="home-fitness-title">Ejercicio en casa</h3><p>Fitness</p></div>
+            </div>
+            <p class="description">Organiza tus sesiones semanales, sigue las demostraciones y el temporizador y completa retos de 30 días. Crea rutinas y registra tus avances.</p>
+            <a class="store-link" href="https://play.google.com/store/apps/details?id=com.lifnook.homefitness&amp;hl=es" target="_blank" rel="noopener">Ver en Google Play</a>
+          </div>
+          <dialog id="home-fitness-gallery" aria-labelledby="home-fitness-gallery-title">
+            <div class="gallery-header">
+              <h2 id="home-fitness-gallery-title">Capturas de Ejercicio en casa</h2>
+              <button type="button" class="icon-button" data-close aria-label="Cerrar las capturas" autofocus>&times;</button>
+            </div>
+            <div class="gallery-stage">
+              <img data-shot="/assets/home-fitness/es-ES/01.webp" width="720" height="1280" alt="En casa sin material" hidden>
+              <img data-shot="/assets/home-fitness/es-ES/02.webp" width="720" height="1280" alt="Organiza tu semana" hidden>
+              <img data-shot="/assets/home-fitness/es-ES/03.webp" width="720" height="1280" alt="Acepta el reto de 30 días" hidden>
+            </div>
+            <div class="gallery-controls">
+              <button type="button" class="icon-button" data-prev aria-label="Captura anterior">&#8592;</button>
+              <span data-count aria-live="polite"></span>
+              <button type="button" class="icon-button" data-next aria-label="Captura siguiente">&#8594;</button>
+            </div>
+          </dialog>
+        </article>
         <article id="food" class="project food" aria-labelledby="food-title">
           <button class="project-art" type="button" data-gallery="food-gallery" aria-label="Ampliar las capturas de Shike">
             <img class="art-shot back-shot" src="/assets/food-diary/en-US/quick-add.webp" width="332" height="592" loading="lazy" alt="">
@@ -211,38 +243,6 @@
               <button type="button" class="icon-button" data-prev aria-label="Captura anterior">←</button>
               <span data-count aria-live="polite"></span>
               <button type="button" class="icon-button" data-next aria-label="Captura siguiente">→</button>
-            </div>
-          </dialog>
-        </article>
-        <article id="home-fitness" class="project fitness" aria-labelledby="home-fitness-title">
-          <button class="project-art" type="button" data-gallery="home-fitness-gallery" aria-label="Ampliar las capturas de Ejercicio en casa">
-            <img class="art-shot back-shot" src="/assets/home-fitness/es-ES/02.webp" width="720" height="1280" loading="lazy" alt="">
-            <img class="art-shot front-shot" src="/assets/home-fitness/es-ES/01.webp" width="720" height="1280" loading="lazy" alt="">
-            <span class="art-expand" aria-hidden="true">&#10530;</span>
-          </button>
-          <div class="project-body">
-            <p class="category"><span class="dot"></span> Entrenamiento con tu propio peso</p>
-            <div class="app-title">
-              <img src="/assets/home-fitness/icon.png" width="46" height="46" loading="lazy" alt="">
-              <div><h3 id="home-fitness-title">Ejercicio en casa</h3><p>Fitness</p></div>
-            </div>
-            <p class="description">Organiza tus sesiones semanales, sigue las demostraciones y el temporizador y completa retos de 30 días. Crea rutinas y registra tus avances.</p>
-            <a class="store-link" href="https://play.google.com/store/apps/details?id=com.lifnook.homefitness&amp;hl=es" target="_blank" rel="noopener">Ver en Google Play</a>
-          </div>
-          <dialog id="home-fitness-gallery" aria-labelledby="home-fitness-gallery-title">
-            <div class="gallery-header">
-              <h2 id="home-fitness-gallery-title">Capturas de Ejercicio en casa</h2>
-              <button type="button" class="icon-button" data-close aria-label="Cerrar las capturas" autofocus>&times;</button>
-            </div>
-            <div class="gallery-stage">
-              <img data-shot="/assets/home-fitness/es-ES/01.webp" width="720" height="1280" alt="En casa sin material" hidden>
-              <img data-shot="/assets/home-fitness/es-ES/02.webp" width="720" height="1280" alt="Organiza tu semana" hidden>
-              <img data-shot="/assets/home-fitness/es-ES/03.webp" width="720" height="1280" alt="Acepta el reto de 30 días" hidden>
-            </div>
-            <div class="gallery-controls">
-              <button type="button" class="icon-button" data-prev aria-label="Captura anterior">&#8592;</button>
-              <span data-count aria-live="polite"></span>
-              <button type="button" class="icon-button" data-next aria-label="Captura siguiente">&#8594;</button>
             </div>
           </dialog>
         </article>
